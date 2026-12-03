@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=docker.io/library/debian extractVersion=^(?<version>\d+\.\d+)$
-ARG DEBIAN_VERSION=13.7
+ARG DEBIAN_VERSION=13.8
 FROM debian:${DEBIAN_VERSION}-slim
 LABEL org.opencontainers.image.authors="drpsychick@drsick.net"
 LABEL org.opencontainers.image.description="SteamCMD with steam user (prerequisite for game servers)"
